@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:58:39Z",
+ "generated_at": "2026-12-04T22:59:39Z",
  "sections": [
   {
    "icon": "🗺",
@@ -1451,6 +1451,28 @@
      "quests": []
     },
     {
+     "name": "Making super antipoisons",
+     "line1": "Herblore 48, Dungeoneering 49",
+     "rate": "9.5M/hr",
+     "badge": "MODERATE",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈7.3M. Requires Herblore 48, Dungeoneering 49. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Making_super_antipoisons",
+     "reqs": [
+      {
+       "s": "Herblore",
+       "l": 48,
+       "rec": false
+      },
+      {
+       "s": "Dungeoneering",
+       "l": 49,
+       "rec": false
+      }
+     ],
+     "quests": []
+    },
+    {
      "name": "Screening soil using Sift Soil (Aerated sediment)",
      "line1": "Archaeology 99, Archaeology 120 (rec), Magic 91, Summoning 50 (rec), Quests: Lunar Diplomacy",
      "rate": "9.4M/hr",
@@ -1575,28 +1597,6 @@
       {
        "s": "Firemaking",
        "l": 75,
-       "rec": false
-      }
-     ],
-     "quests": []
-    },
-    {
-     "name": "Making super antipoisons",
-     "line1": "Herblore 48, Dungeoneering 49",
-     "rate": "8.0M/hr",
-     "badge": "MODERATE",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈7.3M. Requires Herblore 48, Dungeoneering 49. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Making_super_antipoisons",
-     "reqs": [
-      {
-       "s": "Herblore",
-       "l": 48,
-       "rec": false
-      },
-      {
-       "s": "Dungeoneering",
-       "l": 49,
        "rec": false
       }
      ],
@@ -3779,19 +3779,6 @@
      "quests": []
     },
     {
-     "name": "Collecting white berries (Isafdar)",
-     "line1": "Quests: Regicide",
-     "rate": "1.5M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.1K. Requires Quests: Regicide. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Collecting_white_berries#Isafdar",
-     "reqs": [],
-     "quests": [
-      "Regicide"
-     ]
-    },
-    {
      "name": "Making Saradomin brews",
      "line1": "Herblore 81",
      "rate": "1.5M/hr",
@@ -3807,6 +3794,19 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Collecting white berries (Isafdar)",
+     "line1": "Quests: Regicide",
+     "rate": "1.5M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.1K. Requires Quests: Regicide. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Collecting_white_berries#Isafdar",
+     "reqs": [],
+     "quests": [
+      "Regicide"
+     ]
     },
     {
      "name": "Stealing from vegetable stalls",
@@ -5818,28 +5818,9 @@
      "quests": []
     },
     {
-     "name": "Performing Powerful essence rituals",
-     "line1": "Necromancy 95, Quests: Necromancy!",
-     "rate": "6.1M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.5M. Requires Necromancy 95, Quests: Necromancy!. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Performing_Powerful_essence_rituals",
-     "reqs": [
-      {
-       "s": "Necromancy",
-       "l": 95,
-       "rec": false
-      }
-     ],
-     "quests": [
-      "Necromancy!"
-     ]
-    },
-    {
      "name": "Creating empty divine charges",
      "line1": "Invention 101, Crafting 80, Smithing 80, Divination 80",
-     "rate": "6.0M/hr",
+     "rate": "6.1M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈3.9M. Requires Invention 101, Crafting 80, Smithing 80, Divination 80. ",
@@ -5867,6 +5848,25 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Performing Powerful essence rituals",
+     "line1": "Necromancy 95, Quests: Necromancy!",
+     "rate": "6.1M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.5M. Requires Necromancy 95, Quests: Necromancy!. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Performing_Powerful_essence_rituals",
+     "reqs": [
+      {
+       "s": "Necromancy",
+       "l": 95,
+       "rec": false
+      }
+     ],
+     "quests": [
+      "Necromancy!"
+     ]
     },
     {
      "name": "Harvesting incandescent energy (Without Divine-o-matic vacuum)",
@@ -6608,40 +6608,6 @@
      "quests": []
     },
     {
-     "name": "Pickpocketing Wizards' Tower master mages",
-     "line1": "Thieving 106, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec), Quests: The Light Within",
-     "rate": "3.3M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈132.5K. Requires Thieving 106, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec), Quests: The Light Within. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Pickpocketing_Wizards%27_Tower_master_mages",
-     "reqs": [
-      {
-       "s": "Thieving",
-       "l": 106,
-       "rec": false
-      },
-      {
-       "s": "Archaeology",
-       "l": 84,
-       "rec": true
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": true
-      },
-      {
-       "s": "Prayer",
-       "l": 80,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "The Light Within"
-     ]
-    },
-    {
      "name": "Pickpocketing Archaeology professors (Stormguard Citadel)",
      "line1": "Thieving 108, Archaeology 76, Smithing 40, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec)",
      "rate": "3.3M/hr",
@@ -6682,6 +6648,40 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Pickpocketing Wizards' Tower master mages",
+     "line1": "Thieving 106, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec), Quests: The Light Within",
+     "rate": "3.3M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈132.5K. Requires Thieving 106, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec), Quests: The Light Within. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Pickpocketing_Wizards%27_Tower_master_mages",
+     "reqs": [
+      {
+       "s": "Thieving",
+       "l": 106,
+       "rec": false
+      },
+      {
+       "s": "Archaeology",
+       "l": 84,
+       "rec": true
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 80,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "The Light Within"
+     ]
     },
     {
      "name": "Smelting adamant bars (Free-to-play)",
@@ -6743,30 +6743,6 @@
      "quests": []
     },
     {
-     "name": "Performing greater necroplasm rituals",
-     "line1": "Necromancy 60, Necromancy 103 (rec), Quests: Necromancy!",
-     "rate": "3.2M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.0M. Requires Necromancy 60, Necromancy 103 (rec), Quests: Necromancy!. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Performing_greater_necroplasm_rituals",
-     "reqs": [
-      {
-       "s": "Necromancy",
-       "l": 60,
-       "rec": false
-      },
-      {
-       "s": "Necromancy",
-       "l": 103,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "Necromancy!"
-     ]
-    },
-    {
      "name": "Pickpocketing Archaeology professors (Everlight)",
      "line1": "Thieving 108, Archaeology 42, Archaeology 84 (rec), Magic 90 (rec), Prayer 80 (rec)",
      "rate": "3.2M/hr",
@@ -6802,6 +6778,30 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Performing greater necroplasm rituals",
+     "line1": "Necromancy 60, Necromancy 103 (rec), Quests: Necromancy!",
+     "rate": "3.2M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.0M. Requires Necromancy 60, Necromancy 103 (rec), Quests: Necromancy!. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Performing_greater_necroplasm_rituals",
+     "reqs": [
+      {
+       "s": "Necromancy",
+       "l": 60,
+       "rec": false
+      },
+      {
+       "s": "Necromancy",
+       "l": 103,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "Necromancy!"
+     ]
     },
     {
      "name": "Pickpocketing Archaeology professors (Warforge)",
@@ -6915,30 +6915,6 @@
      "quests": []
     },
     {
-     "name": "Completing the Zarosian collection (Zarosian IV)",
-     "line1": "Archaeology 118, Archaeology 120 (rec), Quests: The Vault of Shadows",
-     "rate": "3.1M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.4M. Requires Archaeology 118, Archaeology 120 (rec), Quests: The Vault of Shadows. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Completing_the_Zarosian_collection#Zarosian_IV",
-     "reqs": [
-      {
-       "s": "Archaeology",
-       "l": 118,
-       "rec": false
-      },
-      {
-       "s": "Archaeology",
-       "l": 120,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "The Vault of Shadows"
-     ]
-    },
-    {
      "name": "Pickpocketing Archaeology professors (Orthen)",
      "line1": "Thieving 108, Archaeology 90, Magic 90 (rec), Prayer 80 (rec)",
      "rate": "3.1M/hr",
@@ -7006,6 +6982,30 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Completing the Zarosian collection (Zarosian IV)",
+     "line1": "Archaeology 118, Archaeology 120 (rec), Quests: The Vault of Shadows",
+     "rate": "3.1M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.4M. Requires Archaeology 118, Archaeology 120 (rec), Quests: The Vault of Shadows. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Completing_the_Zarosian_collection#Zarosian_IV",
+     "reqs": [
+      {
+       "s": "Archaeology",
+       "l": 118,
+       "rec": false
+      },
+      {
+       "s": "Archaeology",
+       "l": 120,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "The Vault of Shadows"
+     ]
     },
     {
      "name": "Completing the Zarosian collection (Zarosian III)",
@@ -9254,7 +9254,7 @@
     {
      "name": "Killing the Arch-Glacor (Hard Mode 200 killstreak)",
      "line1": "Combat 138 (rec), Summoning 96, Prayer 95, Herblore 106 (rec), Invention 89 (rec), Quests: City of Senntisten",
-     "rate": "92.2M/hr",
+     "rate": "92.0M/hr",
      "badge": "HIGH",
      "elite": true,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈3.2M. Requires Combat 138 (rec), Summoning 96, Prayer 95, Herblore 106 (rec), Invention 89 (rec), Quests: City of Senntisten. ",
@@ -10154,56 +10154,6 @@
      "quests": []
     },
     {
-     "name": "Killing TzKal-Zuk (Normal mode)",
-     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Summoning 99, Herblore 106, Quests: City of S",
-     "rate": "31.4M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈9.4M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Summoning 99, Herblore 106, Quests: City of Senntisten, Extinction. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_TzKal-Zuk#Normal_mode",
-     "reqs": [
-      {
-       "s": "Attack",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Ranged",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Necromancy",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Defence",
-       "l": 90,
-       "rec": true
-      },
-      {
-       "s": "Summoning",
-       "l": 99,
-       "rec": false
-      },
-      {
-       "s": "Herblore",
-       "l": 106,
-       "rec": false
-      }
-     ],
-     "quests": [
-      "City of Senntisten",
-      "Extinction"
-     ]
-    },
-    {
      "name": "Killing Kerapac, the bound (Solo hard mode)",
      "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec)",
      "rate": "31.4M/hr",
@@ -10254,6 +10204,56 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Killing TzKal-Zuk (Normal mode)",
+     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Summoning 99, Herblore 106, Quests: City of S",
+     "rate": "31.4M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈9.4M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Summoning 99, Herblore 106, Quests: City of Senntisten, Extinction. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_TzKal-Zuk#Normal_mode",
+     "reqs": [
+      {
+       "s": "Attack",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Ranged",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Necromancy",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Defence",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Summoning",
+       "l": 99,
+       "rec": false
+      },
+      {
+       "s": "Herblore",
+       "l": 106,
+       "rec": false
+      }
+     ],
+     "quests": [
+      "City of Senntisten",
+      "Extinction"
+     ]
     },
     {
      "name": "Completing ED2 - Dragonkin Laboratory (Solo)",
@@ -12905,6 +12905,23 @@
      "quests": []
     },
     {
+     "name": "Killing aberrant spectres",
+     "line1": "Slayer 63",
+     "rate": "3.0M/hr",
+     "badge": "MODERATE",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈0. Requires Slayer 63. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_aberrant_spectres",
+     "reqs": [
+      {
+       "s": "Slayer",
+       "l": 63,
+       "rec": false
+      }
+     ],
+     "quests": []
+    },
+    {
      "name": "K'ril Tsutsaroth Alt Guide (Low-level)",
      "line1": "Constitution 70, Magic 99 (rec), Quests: Troll Stronghold, Desert Treasure",
      "rate": "3.0M/hr",
@@ -12928,23 +12945,6 @@
       "Troll Stronghold",
       "Desert Treasure"
      ]
-    },
-    {
-     "name": "Killing aberrant spectres",
-     "line1": "Slayer 63",
-     "rate": "3.0M/hr",
-     "badge": "MODERATE",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈0. Requires Slayer 63. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_aberrant_spectres",
-     "reqs": [
-      {
-       "s": "Slayer",
-       "l": 63,
-       "rec": false
-      }
-     ],
-     "quests": []
     },
     {
      "name": "Killing gladii",
@@ -13351,6 +13351,23 @@
      "quests": []
     },
     {
+     "name": "Killing guards",
+     "line1": "Combat 60 (rec)",
+     "rate": "1.3M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈0. Requires Combat 60 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_guards",
+     "reqs": [
+      {
+       "s": "Combat",
+       "l": 60,
+       "rec": true
+      }
+     ],
+     "quests": []
+    },
+    {
      "name": "Killing TzekHaar-Jad",
      "line1": "Ranged 90, Magic 90, Defence 90 (rec), Summoning 96, Prayer 95, Herblore 106 (rec), Invention 89 (rec)",
      "rate": "1.3M/hr",
@@ -13392,23 +13409,6 @@
       {
        "s": "Invention",
        "l": 89,
-       "rec": true
-      }
-     ],
-     "quests": []
-    },
-    {
-     "name": "Killing guards",
-     "line1": "Combat 60 (rec)",
-     "rate": "1.3M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈0. Requires Combat 60 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_guards",
-     "reqs": [
-      {
-       "s": "Combat",
-       "l": 60,
        "rec": true
       }
      ],
@@ -14291,10 +14291,10 @@
     {
      "name": "Killing nightmares",
      "line1": "Slayer 80, Magic 90, Necromancy 90, Prayer 95 (rec), Herblore 97 (rec), Invention 99 (rec), Dungeoneering 30 (",
-     "rate": "10.5M/hr",
+     "rate": "10.4M/hr",
      "badge": "LOW",
      "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.3M. Requires Slayer 80, Magic 90, Necromancy 90, Prayer 95 (rec), Herblore 97 (rec), Invention 99 (rec), Dungeoneering 30 (rec), Quests: Children of Mah, Desert Treasure, City of Senntisten. ",
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.4M. Requires Slayer 80, Magic 90, Necromancy 90, Prayer 95 (rec), Herblore 97 (rec), Invention 99 (rec), Dungeoneering 30 (rec), Quests: Children of Mah, Desert Treasure, City of Senntisten. ",
      "url": "https://runescape.wiki/w/Money_making_guide/Killing_nightmares",
      "reqs": [
       {
@@ -14392,7 +14392,7 @@
     {
      "name": "Killing abyssal lords",
      "line1": "Slayer 115, Slayer 120 (rec), Magic 99, Defence 99, Prayer 95, Quests: City of Senntisten",
-     "rate": "9.4M/hr",
+     "rate": "9.3M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.0M. Requires Slayer 115, Slayer 120 (rec), Magic 99, Defence 99, Prayer 95, Quests: City of Senntisten. ",
@@ -14426,6 +14426,41 @@
      ],
      "quests": [
       "City of Senntisten"
+     ]
+    },
+    {
+     "name": "Killing muspah",
+     "line1": "Magic 80 (rec), Prayer 92 (rec), Herblore 97 (rec), Summoning 96 (rec), Quests: Fate of the Gods, Desert Treas",
+     "rate": "7.9M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈857.1K. Requires Magic 80 (rec), Prayer 92 (rec), Herblore 97 (rec), Summoning 96 (rec), Quests: Fate of the Gods, Desert Treasure. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_muspah",
+     "reqs": [
+      {
+       "s": "Magic",
+       "l": 80,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 92,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 97,
+       "rec": true
+      },
+      {
+       "s": "Summoning",
+       "l": 96,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "Fate of the Gods",
+      "Desert Treasure"
      ]
     },
     {
@@ -14466,41 +14501,6 @@
      "quests": [
       "The Jack of Spades",
       "The Light Within"
-     ]
-    },
-    {
-     "name": "Killing muspah",
-     "line1": "Magic 80 (rec), Prayer 92 (rec), Herblore 97 (rec), Summoning 96 (rec), Quests: Fate of the Gods, Desert Treas",
-     "rate": "7.8M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈857.1K. Requires Magic 80 (rec), Prayer 92 (rec), Herblore 97 (rec), Summoning 96 (rec), Quests: Fate of the Gods, Desert Treasure. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_muspah",
-     "reqs": [
-      {
-       "s": "Magic",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Prayer",
-       "l": 92,
-       "rec": true
-      },
-      {
-       "s": "Herblore",
-       "l": 97,
-       "rec": true
-      },
-      {
-       "s": "Summoning",
-       "l": 96,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "Fate of the Gods",
-      "Desert Treasure"
      ]
     },
     {
@@ -14669,13 +14669,13 @@
      ]
     },
     {
-     "name": "Killing abyssal beasts (Necromancy)",
+     "name": "Killing abyssal beasts (Melee)",
      "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
      "rate": "6.0M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.6M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Necromancy",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Melee",
      "reqs": [
       {
        "s": "Slayer",
@@ -14696,13 +14696,13 @@
      "quests": []
     },
     {
-     "name": "Killing abyssal beasts (Melee)",
+     "name": "Killing abyssal beasts (Necromancy)",
      "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
      "rate": "6.0M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.6M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Melee",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Necromancy",
      "reqs": [
       {
        "s": "Slayer",
@@ -14835,7 +14835,7 @@
     {
      "name": "Killing the Corporeal Beast (AFK Necromancy)",
      "line1": "Necromancy 120 (rec), Prayer 92 (rec), Quests: Summer's End",
-     "rate": "5.2M/hr",
+     "rate": "5.1M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.5M. Requires Necromancy 120 (rec), Prayer 92 (rec), Quests: Summer's End. ",
@@ -14855,33 +14855,6 @@
      "quests": [
       "Summer's End"
      ]
-    },
-    {
-     "name": "Killing abyssal beasts (Magic)",
-     "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
-     "rate": "5.1M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.4M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Magic",
-     "reqs": [
-      {
-       "s": "Slayer",
-       "l": 105,
-       "rec": false
-      },
-      {
-       "s": "Prayer",
-       "l": 95,
-       "rec": true
-      },
-      {
-       "s": "Herblore",
-       "l": 106,
-       "rec": true
-      }
-     ],
-     "quests": []
     },
     {
      "name": "Killing abyssal savages",
@@ -14921,6 +14894,33 @@
      "quests": [
       "Desert Treasure"
      ]
+    },
+    {
+     "name": "Killing abyssal beasts (Magic)",
+     "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
+     "rate": "5.0M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.5M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Magic",
+     "reqs": [
+      {
+       "s": "Slayer",
+       "l": 105,
+       "rec": false
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 106,
+       "rec": true
+      }
+     ],
+     "quests": []
     },
     {
      "name": "Killing capsarii",
@@ -15119,7 +15119,7 @@
      "rate": "3.3M/hr",
      "badge": "LOW",
      "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈215.2K. Requires Slayer 30. ",
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈215.3K. Requires Slayer 30. ",
      "url": "https://runescape.wiki/w/Money_making_guide/Killing_pyrefiends",
      "reqs": [
       {
@@ -16391,7 +16391,7 @@
      "rate": "≈3.7M/day recurring",
      "badge": "MODERATE",
      "elite": null,
-     "detail": "3.7M per 24h cycle, only ~30 min hands-on per cycle; short cycles assume collecting through a ~16h day, not around the clock. Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.9M. Requires Magic 66, Fishing 68, Farming 83, Quests: Enter the Abyss (miniquest), Lunar Diplomacy, Monkey Madness, Animal Magnetism, The Fremennik Trials, Tree Gnome Village, Shilo Village, Plague's End, Horror from the Deep, As a First Resort, Priest in Peril, Fishing Contest, New Foundations. ",
+     "detail": "3.7M per 24h cycle, only ~30 min hands-on per cycle; short cycles assume collecting through a ~16h day, not around the clock. Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.8M. Requires Magic 66, Fishing 68, Farming 83, Quests: Enter the Abyss (miniquest), Lunar Diplomacy, Monkey Madness, Animal Magnetism, The Fremennik Trials, Tree Gnome Village, Shilo Village, Plague's End, Horror from the Deep, As a First Resort, Priest in Peril, Fishing Contest, New Foundations. ",
      "url": "https://runescape.wiki/w/Money_making_guide/Mega_shop_run#Daily",
      "reqs": [
       {
@@ -16658,7 +16658,7 @@
      "rate": "≈1.8M/day recurring",
      "badge": "MODERATE",
      "elite": null,
-     "detail": "12.3M per 168h cycle, only ~30 min hands-on per cycle; short cycles assume collecting through a ~16h day, not around the clock. Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈11.2M. Requires Magic 66, Fishing 68, Farming 83, Quests: Enter the Abyss (miniquest), Lunar Diplomacy, Monkey Madness, Animal Magnetism, The Fremennik Trials, Tree Gnome Village, Shilo Village, Plague's End, Horror from the Deep, As a First Resort, Priest in Peril, Fishing Contest, New Foundations. ",
+     "detail": "12.3M per 168h cycle, only ~30 min hands-on per cycle; short cycles assume collecting through a ~16h day, not around the clock. Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈11.1M. Requires Magic 66, Fishing 68, Farming 83, Quests: Enter the Abyss (miniquest), Lunar Diplomacy, Monkey Madness, Animal Magnetism, The Fremennik Trials, Tree Gnome Village, Shilo Village, Plague's End, Horror from the Deep, As a First Resort, Priest in Peril, Fishing Contest, New Foundations. ",
      "url": "https://runescape.wiki/w/Money_making_guide/Mega_shop_run#Weekly",
      "reqs": [
       {
