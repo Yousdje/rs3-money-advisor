@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:28:49Z",
+ "generated_at": "2026-12-10T15:29:48Z",
  "sections": [
   {
    "icon": "🗺",
@@ -14226,6 +14226,46 @@
    "personal": true,
    "note": "low-intensity combat — semi-afk camping",
    "items": [
+    {
+     "name": "Killing Sanguine Werewolves (High Level) (Melee)",
+     "line1": "Slayer 99, Attack 120, Strength 120, Prayer 99, Herblore 106, Quests: Heralds of Crimson, The Jack of Spades",
+     "rate": "16.7M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.8M. Requires Slayer 99, Attack 120, Strength 120, Prayer 99, Herblore 106, Quests: Heralds of Crimson, The Jack of Spades. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Sanguine_Werewolves_(High_Level)#Melee",
+     "reqs": [
+      {
+       "s": "Slayer",
+       "l": 99,
+       "rec": false
+      },
+      {
+       "s": "Attack",
+       "l": 120,
+       "rec": false
+      },
+      {
+       "s": "Strength",
+       "l": 120,
+       "rec": false
+      },
+      {
+       "s": "Prayer",
+       "l": 99,
+       "rec": false
+      },
+      {
+       "s": "Herblore",
+       "l": 106,
+       "rec": false
+      }
+     ],
+     "quests": [
+      "Heralds of Crimson",
+      "The Jack of Spades"
+     ]
+    },
     {
      "name": "Killing nightmares",
      "line1": "Slayer 80, Magic 90, Necromancy 90, Prayer 95 (rec), Herblore 97 (rec), Invention 99 (rec), Dungeoneering 30 (",
