@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:30:25Z",
+ "generated_at": "2026-12-11T21:30:26Z",
  "sections": [
   {
    "icon": "🗺",
@@ -7,94 +7,6 @@
    "personal": true,
    "note": "active play (moderate/high intensity) · wiki live-priced estimates · ELITE = optimal variant, filter with the chips",
    "items": [
-    {
-     "name": "Defeating Croesus (Duo)",
-     "line1": "Construction 80 (rec), Woodcutting 99 (rec), Mining 99 (rec), Fishing 99 (rec), Hunter 99 (rec), Magic 90 (rec",
-     "rate": "83.6M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.5M. Requires Construction 80 (rec), Woodcutting 99 (rec), Mining 99 (rec), Fishing 99 (rec), Hunter 99 (rec), Magic 90 (rec), Quests: The Light Within. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Defeating_Croesus#Duo",
-     "reqs": [
-      {
-       "s": "Construction",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Woodcutting",
-       "l": 99,
-       "rec": true
-      },
-      {
-       "s": "Mining",
-       "l": 99,
-       "rec": true
-      },
-      {
-       "s": "Fishing",
-       "l": 99,
-       "rec": true
-      },
-      {
-       "s": "Hunter",
-       "l": 99,
-       "rec": true
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "The Light Within"
-     ]
-    },
-    {
-     "name": "Defeating Croesus (4-person)",
-     "line1": "Construction 80 (rec), Woodcutting 80 (rec), Mining 80 (rec), Fishing 80 (rec), Hunter 80 (rec), Magic 90 (rec",
-     "rate": "65.4M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈156.8K. Requires Construction 80 (rec), Woodcutting 80 (rec), Mining 80 (rec), Fishing 80 (rec), Hunter 80 (rec), Magic 90 (rec), Quests: The Light Within. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Defeating_Croesus#4-person",
-     "reqs": [
-      {
-       "s": "Construction",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Woodcutting",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Mining",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Fishing",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Hunter",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "The Light Within"
-     ]
-    },
     {
      "name": "Cleansing the Gate of Elidinis",
      "line1": "Mining 80 (rec), Summoning 83 (rec), Defence 81 (rec), Magic 66, Necromancy 75, Archaeology 86, Quests: Ode of",
@@ -8990,6 +8902,35 @@
      "quests": []
     },
     {
+     "name": "Killing Zemouregal & Vorkath (Hard Mode w/ Flight Skip)",
+     "line1": "Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry",
+     "rate": "156.6M/hr",
+     "badge": "HIGH",
+     "elite": true,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈3.7M. Requires Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Zemouregal_%26_Vorkath#Hard_Mode_w/_Flight_Skip",
+     "reqs": [
+      {
+       "s": "Combat",
+       "l": 115,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 96,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "Battle of Forinthry"
+     ]
+    },
+    {
      "name": "Killing Amascut, the Devourer (1000 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
      "rate": "129.5M/hr",
@@ -9351,7 +9292,7 @@
     {
      "name": "Killing Nex, Angel of Death (Solo)",
      "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec)",
-     "rate": "80.5M/hr",
+     "rate": "81.1M/hr",
      "badge": "HIGH",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈9.1M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec). ",
@@ -9453,6 +9394,58 @@
      "quests": []
     },
     {
+     "name": "Killing Nex, Angel of Death (4-player)",
+     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec)",
+     "rate": "69.8M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈9.1M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Nex,_Angel_of_Death#4-player",
+     "reqs": [
+      {
+       "s": "Attack",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Ranged",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Necromancy",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Summoning",
+       "l": 96,
+       "rec": false
+      },
+      {
+       "s": "Herblore",
+       "l": 106,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": false
+      },
+      {
+       "s": "Invention",
+       "l": 89,
+       "rec": true
+      }
+     ],
+     "quests": []
+    },
+    {
      "name": "Killing Zamorak, Lord of Chaos (500 enrage)",
      "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Summoning 96, Herblore 106 (rec), Prayer 95, ",
      "rate": "68.9M/hr",
@@ -9510,56 +9503,33 @@
      "quests": []
     },
     {
-     "name": "Killing Nex, Angel of Death (4-player)",
-     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec)",
-     "rate": "68.5M/hr",
+     "name": "Killing Zemouregal & Vorkath (Hard Mode, Magic)",
+     "line1": "Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry",
+     "rate": "64.7M/hr",
      "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈9.1M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Summoning 96, Herblore 106 (rec), Prayer 95, Invention 89 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Nex,_Angel_of_Death#4-player",
+     "elite": true,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈7.4M. Requires Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Zemouregal_%26_Vorkath#Hard_Mode,_Magic",
      "reqs": [
       {
-       "s": "Attack",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Ranged",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Necromancy",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Summoning",
-       "l": 96,
-       "rec": false
-      },
-      {
-       "s": "Herblore",
-       "l": 106,
+       "s": "Combat",
+       "l": 115,
        "rec": true
       },
       {
        "s": "Prayer",
        "l": 95,
-       "rec": false
+       "rec": true
       },
       {
-       "s": "Invention",
-       "l": 89,
+       "s": "Herblore",
+       "l": 96,
        "rec": true
       }
      ],
-     "quests": []
+     "quests": [
+      "Battle of Forinthry"
+     ]
     },
     {
      "name": "Completing Sanctum of Rebirth (Hard Mode)",
@@ -9818,6 +9788,35 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Killing Zemouregal & Vorkath (Hard Mode, Necromancy)",
+     "line1": "Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry",
+     "rate": "47.4M/hr",
+     "badge": "HIGH",
+     "elite": true,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.6M. Requires Combat 115 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Zemouregal_%26_Vorkath#Hard_Mode,_Necromancy",
+     "reqs": [
+      {
+       "s": "Combat",
+       "l": 115,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 96,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "Battle of Forinthry"
+     ]
     },
     {
      "name": "Killing Zamorak, Lord of Chaos (100 enrage)",
@@ -11194,6 +11193,40 @@
      ],
      "quests": [
       "Koschei's Troubles (miniquest)"
+     ]
+    },
+    {
+     "name": "Killing Zemouregal & Vorkath (Normal Mode)",
+     "line1": "Necromancy 90 (rec), Defence 90 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry",
+     "rate": "13.8M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈3.8M. Requires Necromancy 90 (rec), Defence 90 (rec), Prayer 95 (rec), Herblore 96 (rec), Quests: Battle of Forinthry. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Zemouregal_%26_Vorkath#Normal_Mode",
+     "reqs": [
+      {
+       "s": "Necromancy",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Defence",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 96,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "Battle of Forinthry"
      ]
     },
     {
