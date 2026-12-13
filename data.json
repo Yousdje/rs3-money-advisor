@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:30:27Z",
+ "generated_at": "2026-12-13T03:30:29Z",
  "sections": [
   {
    "icon": "🗺",
@@ -166,6 +166,55 @@
      ]
     },
     {
+     "name": "Completing the Vault of Hereditas",
+     "line1": "Thieving 95, Thieving 102 (rec), Magic 90 (rec), Archaeology 84 (rec), Invention 81 (rec), Prayer 80 (rec), Ag",
+     "rate": "36.7M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈79.1K. Requires Thieving 95, Thieving 102 (rec), Magic 90 (rec), Archaeology 84 (rec), Invention 81 (rec), Prayer 80 (rec), Agility 72 (rec), Quests: The Light Within. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Completing_the_Vault_of_Hereditas",
+     "reqs": [
+      {
+       "s": "Thieving",
+       "l": 95,
+       "rec": false
+      },
+      {
+       "s": "Thieving",
+       "l": 102,
+       "rec": true
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Archaeology",
+       "l": 84,
+       "rec": true
+      },
+      {
+       "s": "Invention",
+       "l": 81,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 80,
+       "rec": true
+      },
+      {
+       "s": "Agility",
+       "l": 72,
+       "rec": true
+      }
+     ],
+     "quests": [
+      "The Light Within"
+     ]
+    },
+    {
      "name": "Crafting necrotic runes (Flesh runes)",
      "line1": "Runecrafting 40, Runecrafting 105 (rec), Necromancy 24, Necromancy 50 (rec), Summoning 93 (rec), Archaeology 3",
      "rate": "35.8M/hr",
@@ -283,55 +332,6 @@
      "quests": [
       "Rune Mythos",
       "Hero's Welcome"
-     ]
-    },
-    {
-     "name": "Completing the Vault of Hereditas",
-     "line1": "Thieving 95, Thieving 102 (rec), Magic 90 (rec), Archaeology 84 (rec), Invention 81 (rec), Prayer 80 (rec), Ag",
-     "rate": "34.8M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈79.1K. Requires Thieving 95, Thieving 102 (rec), Magic 90 (rec), Archaeology 84 (rec), Invention 81 (rec), Prayer 80 (rec), Agility 72 (rec), Quests: The Light Within. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Completing_the_Vault_of_Hereditas",
-     "reqs": [
-      {
-       "s": "Thieving",
-       "l": 95,
-       "rec": false
-      },
-      {
-       "s": "Thieving",
-       "l": 102,
-       "rec": true
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": true
-      },
-      {
-       "s": "Archaeology",
-       "l": 84,
-       "rec": true
-      },
-      {
-       "s": "Invention",
-       "l": 81,
-       "rec": true
-      },
-      {
-       "s": "Prayer",
-       "l": 80,
-       "rec": true
-      },
-      {
-       "s": "Agility",
-       "l": 72,
-       "rec": true
-      }
-     ],
-     "quests": [
-      "The Light Within"
      ]
     },
     {
@@ -989,14 +989,15 @@
     },
     {
      "name": "Finding mjolnirs by enchanted key",
-     "line1": "Quests: Making History, Meeting History, Enchanted key (lore activity)",
+     "line1": "Quests: Archaeology 101, Making History, Meeting History, Enchanted key (lore activity)",
      "rate": "14.5M/hr",
      "badge": "HIGH",
      "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈878.8K. Requires Quests: Making History, Meeting History, Enchanted key (lore activity). ",
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈878.8K. Requires Quests: Archaeology 101, Making History, Meeting History, Enchanted key (lore activity). ",
      "url": "https://runescape.wiki/w/Money_making_guide/Finding_mjolnirs_by_enchanted_key",
      "reqs": [],
      "quests": [
+      "Archaeology 101",
       "Making History",
       "Meeting History",
       "Enchanted key (lore activity)"
@@ -1666,6 +1667,25 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Making refined planks at Fort Forinthry (Elder)",
+     "line1": "Construction 90, Quests: New Foundations",
+     "rate": "6.1M/hr",
+     "badge": "MODERATE",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈15.2M. Requires Construction 90, Quests: New Foundations. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Making_refined_planks_at_Fort_Forinthry#Elder",
+     "reqs": [
+      {
+       "s": "Construction",
+       "l": 90,
+       "rec": false
+      }
+     ],
+     "quests": [
+      "New Foundations"
+     ]
     },
     {
      "name": "Hunting igneous jadinkos",
@@ -2528,6 +2548,25 @@
       }
      ],
      "quests": []
+    },
+    {
+     "name": "Making refined planks at Fort Forinthry (Magic)",
+     "line1": "Construction 80, Quests: New Foundations",
+     "rate": "3.0M/hr",
+     "badge": "MODERATE",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.1M. Requires Construction 80, Quests: New Foundations. ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Making_refined_planks_at_Fort_Forinthry#Magic",
+     "reqs": [
+      {
+       "s": "Construction",
+       "l": 80,
+       "rec": false
+      }
+     ],
+     "quests": [
+      "New Foundations"
+     ]
     },
     {
      "name": "Opening muddy chests (No Beast of Burden)",
@@ -6532,28 +6571,6 @@
      ]
     },
     {
-     "name": "Smelting rune bars (Free-to-play)",
-     "line1": "Smithing 50, Smithing 57 (rec)",
-     "rate": "3.3M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈8.0M. Requires Smithing 50, Smithing 57 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Smelting_rune_bars#Free-to-play",
-     "reqs": [
-      {
-       "s": "Smithing",
-       "l": 50,
-       "rec": false
-      },
-      {
-       "s": "Smithing",
-       "l": 57,
-       "rec": true
-      }
-     ],
-     "quests": []
-    },
-    {
      "name": "Smelting rune bars (Members)",
      "line1": "Smithing 50, Smithing 57 (rec), Prayer 91 (rec), Archaeology 102, Smithing 99, Quests: Family Crest, Plague's ",
      "rate": "3.3M/hr",
@@ -6593,6 +6610,28 @@
       "Plague's End",
       "The Light Within"
      ]
+    },
+    {
+     "name": "Smelting rune bars (Free-to-play)",
+     "line1": "Smithing 50, Smithing 57 (rec)",
+     "rate": "3.3M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈8.0M. Requires Smithing 50, Smithing 57 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Smelting_rune_bars#Free-to-play",
+     "reqs": [
+      {
+       "s": "Smithing",
+       "l": 50,
+       "rec": false
+      },
+      {
+       "s": "Smithing",
+       "l": 57,
+       "rec": true
+      }
+     ],
+     "quests": []
     },
     {
      "name": "Pickpocketing Archaeology professors (Infernal Source)",
@@ -6878,38 +6917,6 @@
      "quests": []
     },
     {
-     "name": "Pickpocketing Archaeology professors (Orthen)",
-     "line1": "Thieving 108, Archaeology 90, Magic 90 (rec), Prayer 80 (rec)",
-     "rate": "3.0M/hr",
-     "badge": "LOW",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈121.1K. Requires Thieving 108, Archaeology 90, Magic 90 (rec), Prayer 80 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Pickpocketing_Archaeology_professors#Orthen",
-     "reqs": [
-      {
-       "s": "Thieving",
-       "l": 108,
-       "rec": false
-      },
-      {
-       "s": "Archaeology",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": true
-      },
-      {
-       "s": "Prayer",
-       "l": 80,
-       "rec": true
-      }
-     ],
-     "quests": []
-    },
-    {
      "name": "Pickpocketing Archaeology professors (Daemonheim)",
      "line1": "Thieving 108, Archaeology 103, Dungeoneering 95, Magic 90 (rec), Prayer 80 (rec)",
      "rate": "3.0M/hr",
@@ -6931,6 +6938,38 @@
       {
        "s": "Dungeoneering",
        "l": 95,
+       "rec": false
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 80,
+       "rec": true
+      }
+     ],
+     "quests": []
+    },
+    {
+     "name": "Pickpocketing Archaeology professors (Orthen)",
+     "line1": "Thieving 108, Archaeology 90, Magic 90 (rec), Prayer 80 (rec)",
+     "rate": "3.0M/hr",
+     "badge": "LOW",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈121.1K. Requires Thieving 108, Archaeology 90, Magic 90 (rec), Prayer 80 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Pickpocketing_Archaeology_professors#Orthen",
+     "reqs": [
+      {
+       "s": "Thieving",
+       "l": 108,
+       "rec": false
+      },
+      {
+       "s": "Archaeology",
+       "l": 90,
        "rec": false
       },
       {
@@ -14703,13 +14742,13 @@
      ]
     },
     {
-     "name": "Killing abyssal beasts (Melee)",
+     "name": "Killing abyssal beasts (Necromancy)",
      "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
      "rate": "5.9M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.5M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Melee",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Necromancy",
      "reqs": [
       {
        "s": "Slayer",
@@ -14730,13 +14769,13 @@
      "quests": []
     },
     {
-     "name": "Killing abyssal beasts (Necromancy)",
+     "name": "Killing abyssal beasts (Melee)",
      "line1": "Slayer 105, Prayer 95 (rec), Herblore 106 (rec)",
      "rate": "5.9M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈1.5M. Requires Slayer 105, Prayer 95 (rec), Herblore 106 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Necromancy",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_abyssal_beasts#Melee",
      "reqs": [
       {
        "s": "Slayer",
@@ -15437,13 +15476,13 @@
      ]
     },
     {
-     "name": "Killing K'ril Tsutsaroth (AFK Necromancy)",
+     "name": "K'ril Tsutsaroth Alt Guide (Mid-level)",
      "line1": "Constitution 70, Necromancy 90 (rec), Quests: Troll Stronghold, Necromancy!",
      "rate": "2.5M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈792.9K. Requires Constitution 70, Necromancy 90 (rec), Quests: Troll Stronghold, Necromancy!. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_K%27ril_Tsutsaroth#AFK_Necromancy",
+     "url": "https://runescape.wiki/w/Money_making_guide/K%27ril_Tsutsaroth_Alt_Guide#Mid-level",
      "reqs": [
       {
        "s": "Constitution",
@@ -15462,13 +15501,13 @@
      ]
     },
     {
-     "name": "K'ril Tsutsaroth Alt Guide (Mid-level)",
+     "name": "Killing K'ril Tsutsaroth (AFK Necromancy)",
      "line1": "Constitution 70, Necromancy 90 (rec), Quests: Troll Stronghold, Necromancy!",
      "rate": "2.5M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈792.9K. Requires Constitution 70, Necromancy 90 (rec), Quests: Troll Stronghold, Necromancy!. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/K%27ril_Tsutsaroth_Alt_Guide#Mid-level",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_K%27ril_Tsutsaroth#AFK_Necromancy",
      "reqs": [
       {
        "s": "Constitution",
