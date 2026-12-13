@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:30:48Z",
+ "generated_at": "2026-12-13T21:31:47Z",
  "sections": [
   {
    "icon": "🗺",
@@ -9002,7 +9002,7 @@
     {
      "name": "Killing Amascut, the Devourer (2000 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
-     "rate": "185.4M/hr",
+     "rate": "186.8M/hr",
      "badge": "HIGH",
      "elite": true,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈12.8M. Requires Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Invention 89 (rec). ",
@@ -9239,7 +9239,7 @@
     {
      "name": "Killing Amascut, the Devourer (1000 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
-     "rate": "130.4M/hr",
+     "rate": "131.4M/hr",
      "badge": "HIGH",
      "elite": true,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈12.8M. Requires Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Invention 89 (rec). ",
@@ -9650,7 +9650,7 @@
     {
      "name": "Killing Amascut, the Devourer (750 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
-     "rate": "88.4M/hr",
+     "rate": "89.1M/hr",
      "badge": "HIGH",
      "elite": true,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈12.8M. Requires Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Invention 89 (rec). ",
@@ -9754,7 +9754,7 @@
     {
      "name": "Killing Amascut, the Devourer (500 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
-     "rate": "73.2M/hr",
+     "rate": "73.8M/hr",
      "badge": "HIGH",
      "elite": true,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈12.8M. Requires Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Invention 89 (rec). ",
@@ -9987,7 +9987,7 @@
     {
      "name": "Killing Amascut, the Devourer (100 Enrage)",
      "line1": "Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Inventio",
-     "rate": "59.1M/hr",
+     "rate": "59.6M/hr",
      "badge": "HIGH",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈12.8M. Requires Attack 99, Ranged 99, Magic 99, Necromancy 99, Defence 99 (rec), Herblore 106 (rec), Prayer 95 (rec), Invention 89 (rec). ",
@@ -11889,6 +11889,58 @@
      ]
     },
     {
+     "name": "Killing Amascut, the Devourer (Normal Mode)",
+     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Herblore 96 (rec), Prayer 95 (rec), Invention",
+     "rate": "11.2M/hr",
+     "badge": "HIGH",
+     "elite": null,
+     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.2M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Herblore 96 (rec), Prayer 95 (rec), Invention 89 (rec). ",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Amascut,_the_Devourer#Normal_Mode",
+     "reqs": [
+      {
+       "s": "Attack",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Ranged",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Magic",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Necromancy",
+       "l": 90,
+       "rec": false
+      },
+      {
+       "s": "Defence",
+       "l": 90,
+       "rec": true
+      },
+      {
+       "s": "Herblore",
+       "l": 96,
+       "rec": true
+      },
+      {
+       "s": "Prayer",
+       "l": 95,
+       "rec": true
+      },
+      {
+       "s": "Invention",
+       "l": 89,
+       "rec": true
+      }
+     ],
+     "quests": []
+    },
+    {
      "name": "Killing lava strykewyrms",
      "line1": "Magic 80, Slayer 94, Archaeology 108 (rec), Quests: City of Senntisten",
      "rate": "11.1M/hr",
@@ -12003,58 +12055,6 @@
       {
        "s": "Prayer",
        "l": 94,
-       "rec": true
-      }
-     ],
-     "quests": []
-    },
-    {
-     "name": "Killing Amascut, the Devourer (Normal Mode)",
-     "line1": "Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Herblore 96 (rec), Prayer 95 (rec), Invention",
-     "rate": "10.9M/hr",
-     "badge": "HIGH",
-     "elite": null,
-     "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈4.2M. Requires Attack 90, Ranged 90, Magic 90, Necromancy 90, Defence 90 (rec), Herblore 96 (rec), Prayer 95 (rec), Invention 89 (rec). ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Amascut,_the_Devourer#Normal_Mode",
-     "reqs": [
-      {
-       "s": "Attack",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Ranged",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Magic",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Necromancy",
-       "l": 90,
-       "rec": false
-      },
-      {
-       "s": "Defence",
-       "l": 90,
-       "rec": true
-      },
-      {
-       "s": "Herblore",
-       "l": 96,
-       "rec": true
-      },
-      {
-       "s": "Prayer",
-       "l": 95,
-       "rec": true
-      },
-      {
-       "s": "Invention",
-       "l": 89,
        "rec": true
       }
      ],
@@ -14696,13 +14696,13 @@
    "note": "low-intensity combat — semi-afk camping",
    "items": [
     {
-     "name": "Killing Sanguine Werewolves (High Level) (Melee)",
+     "name": "Killing sanguine werewolves in a player-owned Slayer dungeon (Melee)",
      "line1": "Slayer 99, Attack 120, Strength 120, Prayer 99, Herblore 106, Quests: Heralds of Crimson, The Jack of Spades",
      "rate": "16.9M/hr",
      "badge": "LOW",
      "elite": null,
      "detail": "Wiki estimate at daily guide prices — treat as a ceiling. Startup/input cost ≈2.8M. Requires Slayer 99, Attack 120, Strength 120, Prayer 99, Herblore 106, Quests: Heralds of Crimson, The Jack of Spades. ",
-     "url": "https://runescape.wiki/w/Money_making_guide/Killing_Sanguine_Werewolves_(High_Level)#Melee",
+     "url": "https://runescape.wiki/w/Money_making_guide/Killing_sanguine_werewolves_in_a_player-owned_Slayer_dungeon#Melee",
      "reqs": [
       {
        "s": "Slayer",
